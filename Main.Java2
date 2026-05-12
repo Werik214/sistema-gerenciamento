@@ -1,0 +1,17 @@
+public class Main {
+
+    public static void main(String[] args) {
+
+        System.out.println("============================");
+        System.out.println(" SISTEMA JAVA EXECUTÁVEL ");
+        System.out.println("============================");
+
+        String usuario = "Werik";
+        int idade = 20;
+
+        System.out.println("Usuário: " + usuario);
+        System.out.println("Idade: " + idade);
+
+        System.out.println("Programa executado com sucesso!");
+    }
+}
